@@ -127,7 +127,7 @@ Rename your executable file:
 
 ## Add
 
-Use [mulle-sde](//github.com/mulle-sde) to add MulleBashStringExpansion to your project:
+Use [mulle-sde](https://mulle-sde.github.io/) to add MulleBashStringExpansion to your project:
 
 ``` sh
 mulle-sde add github:MulleWeb/MulleBashStringExpansion
@@ -137,7 +137,7 @@ mulle-sde add github:MulleWeb/MulleBashStringExpansion
 
 ### Install with mulle-sde
 
-Use [mulle-sde](//github.com/mulle-sde) to build and install MulleBashStringExpansion and all dependencies:
+Use [mulle-sde](https://mulle-sde.github.io/) to build and install MulleBashStringExpansion and all dependencies:
 
 ``` sh
 mulle-sde install --prefix /usr/local \
