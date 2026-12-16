@@ -1,6 +1,6 @@
 {
    "name" : "MulleBashStringExpansion",
-   "version" : "0.0.8",
+   "version" : "0.0.9",
    "description" : "🤯 Bash like string expansion",
    "keywords" : [],
    "license" : "BSD-3-Clause",
